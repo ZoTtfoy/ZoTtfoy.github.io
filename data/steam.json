@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30T11:30:30.110Z",
+  "updated": "2026-12-01T19:13:39.965Z",
   "steamId": "76561199120970154",
   "source": "inventory",
-  "inventoryTotal": 282,
+  "inventoryTotal": 285,
   "apps": [
     220,
     550,
@@ -227,7 +227,7 @@
   "lib": {
     "source": "api",
     "totalGames": 145,
-    "totalHours": 3848,
+    "totalHours": 3856,
     "perfect": 5,
     "partial": false
   },
@@ -235,8 +235,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2538.8,
-      "hours2w": 40.9,
+      "hours": 2545.9,
+      "hours2w": 48.1,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -415,7 +415,7 @@
       "appid": 4001890,
       "name": "How to Fish",
       "hours": 17.6,
-      "hours2w": 1.1,
+      "hours2w": 1,
       "last": "",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
       "coverFallback": "",
