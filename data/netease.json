@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T00:22:16.156Z",
+  "updated": "2026-12-04T03:07:55.444Z",
   "uid": "1695307327",
-  "totalSongs": 77609,
+  "totalSongs": 77636,
   "level": 10,
   "source": "rank",
   "likedName": "",
@@ -19,7 +19,7 @@
       "artist": "Foorin",
       "album": "パプリカ",
       "playCount": 0,
-      "score": 100,
+      "score": 63,
       "url": "https://music.163.com/song?id=1294889666"
     },
     {
@@ -27,7 +27,7 @@
       "artist": "陈冠希 / MC仁 / 厨房仔 / 应采儿",
       "album": "三角度",
       "playCount": 0,
-      "score": 91,
+      "score": 57,
       "url": "https://music.163.com/song?id=65739"
     },
     {
@@ -35,39 +35,31 @@
       "artist": "t+pazolite / Massive New Krew / 青木志貴",
       "album": "WACCA テーマソングセレクション",
       "playCount": 0,
-      "score": 85,
+      "score": 56,
       "url": "https://music.163.com/song?id=1965624741"
-    },
-    {
-      "title": "Trouble",
-      "artist": "Avicii / Wayne Hector",
-      "album": "Stories",
-      "playCount": 0,
-      "score": 82,
-      "url": "https://music.163.com/song?id=35090546"
-    },
-    {
-      "title": "あのね。",
-      "artist": "あれくん / 『ユイカ』",
-      "album": "あのね。",
-      "playCount": 0,
-      "score": 82,
-      "url": "https://music.163.com/song?id=1942631186"
     },
     {
       "title": "Galway Girl",
       "artist": "Ed Sheeran",
       "album": "÷ (Deluxe)",
       "playCount": 0,
-      "score": 80,
+      "score": 54,
       "url": "https://music.163.com/song?id=460043704"
+    },
+    {
+      "title": "あのね。",
+      "artist": "あれくん / 『ユイカ』",
+      "album": "あのね。",
+      "playCount": 0,
+      "score": 54,
+      "url": "https://music.163.com/song?id=1942631186"
     },
     {
       "title": "옥탑방 (Rooftop)",
       "artist": "N.Flying",
       "album": "봄이 부시게",
       "playCount": 0,
-      "score": 80,
+      "score": 54,
       "url": "https://music.163.com/song?id=1361002917"
     },
     {
@@ -75,39 +67,47 @@
       "artist": "花粥 / 王胜娚",
       "album": "粥请客（四）",
       "playCount": 0,
-      "score": 80,
+      "score": 54,
       "url": "https://music.163.com/song?id=1313354324"
-    },
-    {
-      "title": "キセキ～未来へ～",
-      "artist": "whiteeeen",
-      "album": "キセキ～未来へ～",
-      "playCount": 0,
-      "score": 77,
-      "url": "https://music.163.com/song?id=426850114"
     },
     {
       "title": "泡と鎖*",
       "artist": "ロイ-RöE-",
       "album": "ウカ*",
       "playCount": 0,
-      "score": 77,
+      "score": 52,
       "url": "https://music.163.com/song?id=1318519746"
+    },
+    {
+      "title": "Trouble",
+      "artist": "Avicii / Wayne Hector",
+      "album": "Stories",
+      "playCount": 0,
+      "score": 50,
+      "url": "https://music.163.com/song?id=35090546"
     },
     {
       "title": "Our Glory Road",
       "artist": "风风kaze_",
       "album": "《全职高手》第二季动画ed——Our Glory Road",
       "playCount": 0,
-      "score": 74,
+      "score": 50,
       "url": "https://music.163.com/song?id=1497087398"
+    },
+    {
+      "title": "キセキ～未来へ～",
+      "artist": "whiteeeen",
+      "album": "キセキ～未来へ～",
+      "playCount": 0,
+      "score": 49,
+      "url": "https://music.163.com/song?id=426850114"
     },
     {
       "title": "小城夏天",
       "artist": "LBI利比",
       "album": "小城夏天",
       "playCount": 0,
-      "score": 71,
+      "score": 49,
       "url": "https://music.163.com/song?id=1934251776"
     },
     {
@@ -115,7 +115,7 @@
       "artist": "接个吻，开一枪 / 沈以诚 / 薛明媛",
       "album": "失眠飞行",
       "playCount": 0,
-      "score": 71,
+      "score": 49,
       "url": "https://music.163.com/song?id=1365898499"
     },
     {
@@ -123,31 +123,31 @@
       "artist": "冯沁苑(买辣椒也用券)",
       "album": "起风了",
       "playCount": 0,
-      "score": 71,
+      "score": 49,
       "url": "https://music.163.com/song?id=1330348068"
-    },
-    {
-      "title": "17才",
-      "artist": "ハルカトミユキ",
-      "album": "17才",
-      "playCount": 0,
-      "score": 68,
-      "url": "https://music.163.com/song?id=1313107917"
     },
     {
       "title": "My Friend",
       "artist": "SPYAIR",
       "album": "SPYAIR LIVE at 武道館 2012",
       "playCount": 0,
-      "score": 54,
+      "score": 45,
       "url": "https://music.163.com/song?id=401250377"
+    },
+    {
+      "title": "17才",
+      "artist": "ハルカトミユキ",
+      "album": "17才",
+      "playCount": 0,
+      "score": 45,
+      "url": "https://music.163.com/song?id=1313107917"
     },
     {
       "title": "Wicked Wonderland (Radio Edit)",
       "artist": "Tungevaag",
       "album": "Wicked Wonderland",
       "playCount": 0,
-      "score": 51,
+      "score": 44,
       "url": "https://music.163.com/song?id=28694864"
     },
     {
@@ -155,7 +155,7 @@
       "artist": "CREAM",
       "album": "CHANGE",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=41667313"
     },
     {
@@ -163,7 +163,7 @@
       "artist": "得田真裕",
       "album": "フジテレビ系ドラマ「いつかこの恋を思い出してきっと泣いてしまう」オリジナルサウンドトラック",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=404182725"
     },
     {
@@ -171,7 +171,7 @@
       "artist": "铁痕电台-MSR / Sophia Pae",
       "album": "JUST THE START",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3465076960"
     },
     {
@@ -179,7 +179,7 @@
       "artist": "指尖笑",
       "album": "戏里梦外",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3463385285"
     },
     {
@@ -187,7 +187,7 @@
       "artist": "朔时 / 鲨潜 / 诗岸",
       "album": "慰心诗",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3456414340"
     },
     {
@@ -195,7 +195,7 @@
       "artist": "ファル公 / 篠崎あやと / 大瀬良あい",
       "album": "わらわを俗世へ連れてって！",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3450889750"
     },
     {
@@ -203,7 +203,7 @@
       "artist": "Marino / Luminati Suns",
       "album": "Im Sorry Mom (Remix)",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3423271593"
     },
     {
@@ -211,7 +211,7 @@
       "artist": "秋山黄色 / yama",
       "album": "Scissor Hands Up",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3349353967"
     },
     {
@@ -219,7 +219,7 @@
       "artist": "深海呼吸",
       "album": "银河列车",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=2721685111"
     },
     {
@@ -227,7 +227,7 @@
       "artist": "andymori",
       "album": "ファンファーレと熱狂",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=22714590"
     },
     {
@@ -235,7 +235,7 @@
       "artist": "ウォルピスカーター",
       "album": "これからもウォルピス社の提供でお送りします。",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=1355846808"
     },
     {
@@ -243,7 +243,7 @@
       "artist": "SawanoHiroyuki[nZk] / 瑞葵(mizuki) / Yosh / R!N/Gemie / Tielle / naNami",
       "album": "R∃/MEMBER",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=1350129438"
     },
     {
@@ -251,7 +251,7 @@
       "artist": "格温",
       "album": "堂吉诃德的信念",
       "playCount": 0,
-      "score": 42,
+      "score": 17,
       "url": "https://music.163.com/song?id=3455206050"
     },
     {
@@ -259,215 +259,55 @@
       "artist": "緑黄色社会",
       "album": "sabotage",
       "playCount": 0,
-      "score": 42,
+      "score": 17,
       "url": "https://music.163.com/song?id=1401080930"
-    },
-    {
-      "title": "雪の日とラブソング",
-      "artist": "はりーP / 初音ミク",
-      "album": "僕が最後に鳴らした音は",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=562675526"
-    },
-    {
-      "title": "Utopia",
-      "artist": "Elliot Hsu",
-      "album": "Utopia",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=38679061"
-    },
-    {
-      "title": "Wolfs",
-      "artist": "Mount Dreams",
-      "album": "Début Album",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=36492803"
-    },
-    {
-      "title": "有人喜欢（你有多久都没有看到过蓝天）",
-      "artist": "橘猫烧鲷鱼",
-      "album": "有人喜欢（你有多久都没有看到过蓝天）",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3381878429"
-    },
-    {
-      "title": "世界の歩き方",
-      "artist": "月詠み",
-      "album": "世界の歩き方",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3372743662"
-    },
-    {
-      "title": "我该怎么和你告别",
-      "artist": "半梦人乐队",
-      "album": "我该怎么和你告别",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3360382135"
-    },
-    {
-      "title": "さようなら、花泥棒さん",
-      "artist": "メル / 初音ミク",
-      "album": "さようなら、花泥棒さん",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3354771761"
-    },
-    {
-      "title": "もうじき夏が終わるから",
-      "artist": "n-buna / 初音ミク",
-      "album": "花と水飴、最終電車",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=33367332"
-    },
-    {
-      "title": "玉兰开花三月三",
-      "artist": "洛天依 / 乌龟Sui / 亚小琨",
-      "album": "玉兰开花三月三",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3325266889"
-    },
-    {
-      "title": "(W)HERE",
-      "artist": "ヒトリエ",
-      "album": "イマジナリー・モノフィクション",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=28267742"
     },
     {
       "title": "My Color(Solo voice)",
       "artist": "DAIKI(AWSM.)",
       "album": "TO BE HERO X Original Soundtrack \"ラッキーシアン\"",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=2745229802"
-    },
-    {
-      "title": "光線歌",
-      "artist": "Guiano",
-      "album": "光線歌",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2704274431"
-    },
-    {
-      "title": "Nobody Compares",
-      "artist": "One Direction",
-      "album": "Take Me Home (Special Deluxe Edition)",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=26608504"
     },
     {
       "title": "夢の終わり 愛の始まり",
       "artist": "アンジェラ・アキ",
       "album": "夢の終わり 愛の始まり",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=26554055"
-    },
-    {
-      "title": "劣等哀歌 (feat. 初音ミク & 重音テト)",
-      "artist": "MIMI / 初音ミク / 重音テト",
-      "album": "劣等哀歌 (feat. 初音ミク & 重音テト)",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2644623438"
     },
     {
       "title": "Nice To Meet You",
       "artist": "Myles Smith",
       "album": "A Minute...",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=2639502706"
-    },
-    {
-      "title": "負けヒロインのテーマ",
-      "artist": "うたたね歌菜",
-      "album": "負けヒロインが多すぎる！オリジナル・サウンドトラック VOL.1",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2635226403"
-    },
-    {
-      "title": "Anywhere Is",
-      "artist": "Enya",
-      "album": "Paint the Sky with Stars",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2530437"
     },
     {
       "title": "初恋",
       "artist": "茉ひる",
       "album": "Handle",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=2164086049"
-    },
-    {
-      "title": "A Well-Earned Celebration",
-      "artist": "Evan Call",
-      "album": "TVアニメ『葬送のフリーレン』Original Soundtrack～Pre-release～",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2116383140"
     },
     {
       "title": "マサキじゃないけど好き",
       "artist": "ハコニワリリィ",
       "album": "キョリ感 (Special Edition)",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=1948537486"
-    },
-    {
-      "title": "1/100のアイ",
-      "artist": "すりぃ / 初音ミク",
-      "album": "パラドックス",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1914695652"
-    },
-    {
-      "title": "Catch the Wave",
-      "artist": "livetune / 初音ミク",
-      "album": "初音ミク Project DIVA MEGA39’s 10th アニバーサリーコレクション",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1824721966"
-    },
-    {
-      "title": "ネオネオン",
-      "artist": "DECO*27 / 初音ミク",
-      "album": "アンデッドアリス",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1497529942"
-    },
-    {
-      "title": "Traveling Light",
-      "artist": "Joel Hanson / Sara Groves",
-      "album": "Traveling Light",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1491585"
     },
     {
       "title": "Heartbeat",
       "artist": "KORAYUME",
       "album": "Heartbeat",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=1337702711"
     },
     {
@@ -475,79 +315,39 @@
       "artist": "鹿乃",
       "album": "one",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=537854740"
-    },
-    {
-      "title": "A Thousand Miles",
-      "artist": "Vanessa Carlton",
-      "album": "Best of Vanessa Carlton",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3795680"
     },
     {
       "title": "The Hopes",
       "artist": "veks",
       "album": "The Hopes",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=3442780658"
-    },
-    {
-      "title": "花骨朵",
-      "artist": "洛天依Official / 亞細亞曠世奇才",
-      "album": "一一",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3438968283"
-    },
-    {
-      "title": "Fight Song / Amazing Grace",
-      "artist": "The Piano Guys",
-      "album": "Fight Song / Amazing Grace",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=34200785"
     },
     {
       "title": "NightFall (夜幕)",
       "artist": "JietheWrld",
       "album": "NightFall (夜幕)",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=3415916060"
-    },
-    {
-      "title": "寂月",
-      "artist": "阿鲲",
-      "album": "苍兰诀 影视原声带",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3357948959"
     },
     {
       "title": "let it go",
       "artist": "陈老师LILC / 陈俞霏",
       "album": "关于我",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=3345494163"
-    },
-    {
-      "title": "句With You",
-      "artist": "摄音记 / 张天奕ZTYick / 杨世贸",
-      "album": "有一天、我跳下了船",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3338418186"
     },
     {
       "title": "Blank Space",
       "artist": "Vitamin String Quartet",
       "album": "VSQ Performs the Hits of 2014",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=31384974"
     },
     {
@@ -555,23 +355,15 @@
       "artist": "安田レイ",
       "album": "Will",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=29460678"
-    },
-    {
-      "title": "アイロニ",
-      "artist": "すこっぷ / 初音ミク",
-      "album": "VOCAROCK collection 4 feat. 初音ミク",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=28411815"
     },
     {
       "title": "minamo",
       "artist": "ゆかな",
       "album": "TVアニメ「アマガミSS」ENDING THEME COLLECTION",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=28302837"
     },
     {
@@ -579,7 +371,7 @@
       "artist": "三浦大知",
       "album": "Horizon Dreamer",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2630258193"
     },
     {
@@ -587,7 +379,7 @@
       "artist": "eill",
       "album": "my dream box",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2628286709"
     },
     {
@@ -595,7 +387,7 @@
       "artist": "涼海ネモ",
       "album": "楔",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2119807606"
     },
     {
@@ -603,7 +395,7 @@
       "artist": "八木海莉",
       "album": "know me...",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2095882368"
     },
     {
@@ -611,7 +403,7 @@
       "artist": "カンザキイオリ",
       "album": "不器用な男",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=1911301853"
     },
     {
@@ -619,7 +411,7 @@
       "artist": "ヰ世界情緒",
       "album": "創生",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=1907751320"
     },
     {
@@ -627,55 +419,15 @@
       "artist": "Avicii",
       "album": "AVĪCI（02） (Reboot)",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=1850920622"
-    },
-    {
-      "title": "HACK",
-      "artist": "末吉秀太",
-      "album": "夏恋バスケット♪",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=1460572578"
-    },
-    {
-      "title": "思想犯",
-      "artist": "ヨルシカ",
-      "album": "思想犯",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=1457709580"
-    },
-    {
-      "title": "impulse",
-      "artist": "AliA",
-      "album": "AliVe",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=1349892107"
-    },
-    {
-      "title": "Euphoria",
-      "artist": "じん / IA",
-      "album": "IA/04 -STAR-",
-      "playCount": 0,
-      "score": 34,
-      "url": "https://music.163.com/song?id=551339691"
-    },
-    {
-      "title": "Don't Walk Away",
-      "artist": "Johannes Hager / Jacob Alm",
-      "album": "Don't Walk Away",
-      "playCount": 0,
-      "score": 34,
-      "url": "https://music.163.com/song?id=511921174"
     },
     {
       "title": "Closer",
       "artist": "The Chainsmokers / Halsey",
       "album": "Closer",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=423228325"
     },
     {
@@ -683,7 +435,7 @@
       "artist": "张卡斯 / 洛天依Official",
       "album": "一一",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=3459793489"
     },
     {
@@ -691,23 +443,15 @@
       "artist": "龚琳娜",
       "album": "有一种远方叫阿里",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=3330150662"
-    },
-    {
-      "title": "メタモリボン",
-      "artist": "emon (Tes.) / 鏡音リン",
-      "album": "メタモリボン",
-      "playCount": 0,
-      "score": 34,
-      "url": "https://music.163.com/song?id=2010289108"
     },
     {
       "title": "ラッキー☆オーブ",
       "artist": "emon (Tes.) / 初音ミク",
       "album": "Lucky☆Orb",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=1363687284"
     },
     {
@@ -715,7 +459,7 @@
       "artist": "CREAM",
       "album": "Sounds Good",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=1309915266"
     },
     {
@@ -723,7 +467,7 @@
       "artist": "back number",
       "album": "わたがし",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=698951"
     },
     {
@@ -731,7 +475,7 @@
       "artist": "nobodyknows+",
       "album": "Gundam 30th Anniversary Box Gundam Songs 145",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=4939896"
     },
     {
@@ -739,7 +483,7 @@
       "artist": "Lady Gaga",
       "album": "The Cure",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=472045959"
     },
     {
@@ -747,7 +491,7 @@
       "artist": "High Dive Heart",
       "album": "Misfit",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=452620634"
     },
     {
@@ -755,7 +499,7 @@
       "artist": "碧蓝航线",
       "album": "碧蓝航线 大型活动OST Vol.7「开幕！天使们的碧蓝舞台」OST",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3465888290"
     },
     {
@@ -763,7 +507,7 @@
       "artist": "Evil Neuro / かめりあ",
       "album": "do_not_reboot",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3460352852"
     },
     {
@@ -771,7 +515,7 @@
       "artist": "供销社乐队 / 边缘",
       "album": "遗憾总是贯穿人生始终",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3452837932"
     },
     {
@@ -779,7 +523,7 @@
       "artist": "稲葉陽炎 / 重音テト / GUMI",
       "album": "HYPER☆FUMETSU",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3452311199"
     },
     {
@@ -787,7 +531,7 @@
       "artist": "さちこ",
       "album": "消えゆく花火の下で君を愛す",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3408854657"
     },
     {
@@ -795,7 +539,7 @@
       "artist": "向小羊",
       "album": "冬与春与我",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3336500196"
     },
     {
@@ -803,8 +547,264 @@
       "artist": "ナツノセ",
       "album": "蝉時雨",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=2752349497"
+    },
+    {
+      "title": "斑彩",
+      "artist": "kobasolo / 由 -iu-",
+      "album": "斑彩",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2725982315"
+    },
+    {
+      "title": "Blued Memory",
+      "artist": "Dankidz / なこたんまる",
+      "album": "Blued Memory",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2658113537"
+    },
+    {
+      "title": "Wave",
+      "artist": "清水美依紗",
+      "album": "Wave",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2604133850"
+    },
+    {
+      "title": "8の季節",
+      "artist": "Haruka Nakamura",
+      "album": "劇場アニメ ルックバック オリジナルサウンドトラック",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2600522738"
+    },
+    {
+      "title": "Sugarless GiRL",
+      "artist": "CAPSULE",
+      "album": "Sugarless GiRL",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=22657352"
+    },
+    {
+      "title": "Dangerous",
+      "artist": "Olivia Addams",
+      "album": "Dangerous",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2085760327"
+    },
+    {
+      "title": "Never See Me Again",
+      "artist": "Goostavo",
+      "album": "Never See Me Again",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1996755298"
+    },
+    {
+      "title": "風色Letter",
+      "artist": "水瀬いのり",
+      "album": "glow",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1958689637"
+    },
+    {
+      "title": "夏に溺れたい",
+      "artist": "Nao'ymt / 伊沢麻未",
+      "album": "夏に溺れたい",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1945498699"
+    },
+    {
+      "title": "僕にできること",
+      "artist": "Nissy(西島隆弘)",
+      "album": "僕にできること",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1456661718"
+    },
+    {
+      "title": "提拉米苏",
+      "artist": "新乐尘符 / 李思雨",
+      "album": "提拉米苏",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1393616255"
+    },
+    {
+      "title": "Something Just Like This / Hungarian Rhapsody",
+      "artist": "The Piano Guys / Guy Berryman / Chris Martin / Andrew Taggart",
+      "album": "Something Just Like This / Hungarian Rhapsody",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=533296050"
+    },
+    {
+      "title": "東京キャスター",
+      "artist": "はりーP / 初音ミク",
+      "album": "RESCUE OF RAINBOWS",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=4884207"
+    },
+    {
+      "title": "ウミユリ海底譚",
+      "artist": "nameless / n-buna",
+      "album": "ニコラボ",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=448706077"
+    },
+    {
+      "title": "Alice in 冷凍庫",
+      "artist": "Orangestar / IA",
+      "album": "Alice in 冷凍庫",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=447279046"
+    },
+    {
+      "title": "Elements",
+      "artist": "John Michael Howell / ZVC",
+      "album": "Elements",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3437428784"
+    },
+    {
+      "title": "時化",
+      "artist": "Guiano",
+      "album": "時化",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3417909466"
+    },
+    {
+      "title": "纸翼留白 洛天依 ver.|prod.lucien",
+      "artist": "洛天依 / 路灯 / J_2C",
+      "album": "毕业季·纸翼留白",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3417133296"
+    },
+    {
+      "title": "High Hopes",
+      "artist": "Chris James",
+      "album": "LET THE LIGHT IN!",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3403921825"
+    },
+    {
+      "title": "昔へ送る言葉",
+      "artist": "楓 / 宮舞モカ",
+      "album": "昔へ送る言葉",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3388517323"
+    },
+    {
+      "title": "夏日幻想（feat.ayuriあゆり）",
+      "artist": "ayuriあゆり",
+      "album": "夏日幻想",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3328421743"
+    },
+    {
+      "title": "25コ目の染色体",
+      "artist": "上白石萌音",
+      "album": "Dear Jubilee -RADWIMPS TRIBUTE-",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3319487288"
+    },
+    {
+      "title": "Wake (Studio)",
+      "artist": "Hillsong Young & Free",
+      "album": "We Are Young & Free",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=33051312"
+    },
+    {
+      "title": "Spirits",
+      "artist": "KOKIA",
+      "album": "アルカディアの蒼き巫女 オリジナル・サウンドトラック",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=32069326"
+    },
+    {
+      "title": "空想フォレスト",
+      "artist": "伊東歌詞太郎",
+      "album": "一意専心",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=28524471"
+    },
+    {
+      "title": "華色の青春",
+      "artist": "うたたね歌菜",
+      "album": "負けヒロインが多すぎる！オリジナル・サウンドトラック VOL.1",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2635226404"
+    },
+    {
+      "title": "消えない温度",
+      "artist": "Kotoha",
+      "album": "Autumn Vox",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2617286665"
+    },
+    {
+      "title": "春風 (feat. nakotanmaru)",
+      "artist": "Ton Magie / RoaNn / なこたんまる",
+      "album": "春風 (feat. nakotanmaru)",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2599850139"
+    },
+    {
+      "title": "泡沫、哀のまほろば (幻想万華鏡 永夜異変の章 OP主題歌)",
+      "artist": "幽閉サテライト",
+      "album": "泡沫、哀のまほろば (幻想万華鏡 永夜異変の章OP主題歌「泡沫、哀のまほろば」収録)",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=22780387"
+    },
+    {
+      "title": "マイペース",
+      "artist": "SunSet Swish",
+      "album": "SunSet Swish 5th Anniversary Complete Best",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=22766135"
+    },
+    {
+      "title": "ブレーメン - Bremen",
+      "artist": "BAK / 優里",
+      "album": "ブレーメン - Bremen",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2136860957"
+    },
+    {
+      "title": "満ちてゆく",
+      "artist": "藤井風",
+      "album": "満ちてゆく",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2135625944"
     }
   ],
   "allTime": [
@@ -821,7 +821,7 @@
       "artist": "吐息 / v flower / Arh",
       "album": "ひとえに",
       "playCount": 0,
-      "score": 93,
+      "score": 91,
       "url": "https://music.163.com/song?id=1813850521"
     },
     {
@@ -829,7 +829,7 @@
       "artist": "VALORANT / Grabbitz / bbno$",
       "album": "Ticking Away",
       "playCount": 0,
-      "score": 89,
+      "score": 88,
       "url": "https://music.163.com/song?id=2068401809"
     },
     {
@@ -845,7 +845,7 @@
       "artist": "银临 / 徐梦圆",
       "album": "",
       "playCount": 0,
-      "score": 69,
+      "score": 68,
       "url": "https://music.163.com/song?id=2156181840"
     },
     {
@@ -853,7 +853,7 @@
       "artist": "Axero",
       "album": "True Stories",
       "playCount": 0,
-      "score": 67,
+      "score": 66,
       "url": "https://music.163.com/song?id=35314106"
     },
     {
@@ -861,7 +861,7 @@
       "artist": "RADWIMPS",
       "album": "君の名は。",
       "playCount": 0,
-      "score": 67,
+      "score": 66,
       "url": "https://music.163.com/song?id=426881480"
     },
     {
@@ -869,7 +869,7 @@
       "artist": "橘子海 (Orange Ocean)",
       "album": "浪潮上岸 (Tears In Ocean)",
       "playCount": 0,
-      "score": 65,
+      "score": 64,
       "url": "https://music.163.com/song?id=1359818052"
     },
     {
@@ -877,7 +877,7 @@
       "artist": "沐轻 / 花娆 / 姬七汐 / 鹿鸣",
       "album": "千里邀月",
       "playCount": 0,
-      "score": 61,
+      "score": 60,
       "url": "https://music.163.com/song?id=1390592883"
     },
     {
@@ -885,7 +885,7 @@
       "artist": "岩崎琢",
       "album": "クオリディア・コード オリジナル・サウンドトラック2",
       "playCount": 0,
-      "score": 59,
+      "score": 58,
       "url": "https://music.163.com/song?id=464377503"
     },
     {
@@ -909,7 +909,7 @@
       "artist": "洛天依Official / ilem",
       "album": "2:3",
       "playCount": 0,
-      "score": 57,
+      "score": 56,
       "url": "https://music.163.com/song?id=1345872140"
     },
     {
@@ -933,7 +933,7 @@
       "artist": "Yunomi / 鬼頭明里",
       "album": "恋のうた  feat. 由崎司",
       "playCount": 0,
-      "score": 55,
+      "score": 54,
       "url": "https://music.163.com/song?id=1484336476"
     },
     {
@@ -941,7 +941,7 @@
       "artist": "Sad Eye / Ted Nights / Swedish Red Elephant",
       "album": "Chemistry",
       "playCount": 0,
-      "score": 54,
+      "score": 53,
       "url": "https://music.163.com/song?id=529987335"
     },
     {
@@ -949,15 +949,23 @@
       "artist": "ロクデナシ",
       "album": "スピカ",
       "playCount": 0,
-      "score": 54,
+      "score": 53,
       "url": "https://music.163.com/song?id=2053002545"
+    },
+    {
+      "title": "Everywhere We Go",
+      "artist": "陈冠希 / MC仁 / 厨房仔 / 应采儿",
+      "album": "三角度",
+      "playCount": 0,
+      "score": 53,
+      "url": "https://music.163.com/song?id=65739"
     },
     {
       "title": "クリームソーダとシャンデリア",
       "artist": "Edo_Ame江户糖 / 草食考拉",
       "album": "クリームソーダとシャンデリア",
       "playCount": 0,
-      "score": 53,
+      "score": 52,
       "url": "https://music.163.com/song?id=1877070976"
     },
     {
@@ -969,19 +977,11 @@
       "url": "https://music.163.com/song?id=2082330819"
     },
     {
-      "title": "Everywhere We Go",
-      "artist": "陈冠希 / MC仁 / 厨房仔 / 应采儿",
-      "album": "三角度",
-      "playCount": 0,
-      "score": 52,
-      "url": "https://music.163.com/song?id=65739"
-    },
-    {
       "title": "Artemis",
       "artist": "Kirara Magic / Yirokos",
       "album": "Artemis",
       "playCount": 0,
-      "score": 52,
+      "score": 51,
       "url": "https://music.163.com/song?id=1815899655"
     },
     {
@@ -997,7 +997,7 @@
       "artist": "聲無哀樂SWAL",
       "album": "聲有•山天物我",
       "playCount": 0,
-      "score": 51,
+      "score": 50,
       "url": "https://music.163.com/song?id=2066759969"
     },
     {
@@ -1005,7 +1005,7 @@
       "artist": "FLuoRiTe",
       "album": "Keys",
       "playCount": 0,
-      "score": 51,
+      "score": 50,
       "url": "https://music.163.com/song?id=1865555522"
     },
     {
@@ -1021,7 +1021,7 @@
       "artist": "A-39 / 沙包P / 初音ミク",
       "album": "雪降り、メリクリ",
       "playCount": 0,
-      "score": 50,
+      "score": 49,
       "url": "https://music.163.com/song?id=1806728549"
     },
     {
@@ -1045,7 +1045,7 @@
       "artist": "Akie秋绘",
       "album": "雨声残响",
       "playCount": 0,
-      "score": 49,
+      "score": 48,
       "url": "https://music.163.com/song?id=1814930102"
     },
     {
@@ -1053,7 +1053,7 @@
       "artist": "姜米條 / Pigeon Games",
       "album": "Pigeon Games 2周年",
       "playCount": 0,
-      "score": 49,
+      "score": 48,
       "url": "https://music.163.com/song?id=1818777226"
     },
     {
@@ -1061,7 +1061,7 @@
       "artist": "HOPE-T / 接个吻，开一枪",
       "album": "锦里（Original Mix）",
       "playCount": 0,
-      "score": 48,
+      "score": 47,
       "url": "https://music.163.com/song?id=441617611"
     },
     {
@@ -1069,7 +1069,7 @@
       "artist": "湘南乃風",
       "album": "湘南乃風 〜一五一会〜",
       "playCount": 0,
-      "score": 48,
+      "score": 47,
       "url": "https://music.163.com/song?id=1306000879"
     },
     {
@@ -1077,15 +1077,23 @@
       "artist": "Rigël Theatre",
       "album": "SOLROS ～Eternal Memory～",
       "playCount": 0,
-      "score": 48,
+      "score": 47,
       "url": "https://music.163.com/song?id=32717382"
+    },
+    {
+      "title": "失眠飞行",
+      "artist": "接个吻，开一枪 / 沈以诚 / 薛明媛",
+      "album": "失眠飞行",
+      "playCount": 0,
+      "score": 47,
+      "url": "https://music.163.com/song?id=1365898499"
     },
     {
       "title": "千本桜",
       "artist": "黒うさP / 初音ミク",
       "album": "千本桜",
       "playCount": 0,
-      "score": 48,
+      "score": 47,
       "url": "https://music.163.com/song?id=26096272"
     },
     {
@@ -1093,16 +1101,8 @@
       "artist": "Jim Guthrie / JJ Ipsen",
       "album": "You, Me & Gravity: The Music of Planet Coaster",
       "playCount": 0,
-      "score": 47,
-      "url": "https://music.163.com/song?id=447076277"
-    },
-    {
-      "title": "失眠飞行",
-      "artist": "接个吻，开一枪 / 沈以诚 / 薛明媛",
-      "album": "失眠飞行",
-      "playCount": 0,
       "score": 46,
-      "url": "https://music.163.com/song?id=1365898499"
+      "url": "https://music.163.com/song?id=447076277"
     },
     {
       "title": "Prelude (VIP Edit)",
@@ -1117,7 +1117,7 @@
       "artist": "文希Vensey",
       "album": "东曦既驾",
       "playCount": 0,
-      "score": 46,
+      "score": 45,
       "url": "https://music.163.com/song?id=1858920459"
     },
     {
@@ -1125,7 +1125,7 @@
       "artist": "TheFatRat",
       "album": "Fly Away",
       "playCount": 0,
-      "score": 46,
+      "score": 45,
       "url": "https://music.163.com/song?id=486814379"
     },
     {
@@ -1133,7 +1133,7 @@
       "artist": "HOPE-T",
       "album": "没时间解释了，快上车！",
       "playCount": 0,
-      "score": 46,
+      "score": 45,
       "url": "https://music.163.com/song?id=413829329"
     },
     {
@@ -1141,7 +1141,7 @@
       "artist": "Fred V & Grafix",
       "album": "Hospital: We Are 21",
       "playCount": 0,
-      "score": 46,
+      "score": 45,
       "url": "https://music.163.com/song?id=459720150"
     },
     {
@@ -1149,8 +1149,16 @@
       "artist": "Grand Thaw",
       "album": "SOLROS",
       "playCount": 0,
-      "score": 46,
+      "score": 45,
       "url": "https://music.163.com/song?id=28977399"
+    },
+    {
+      "title": "パプリカ",
+      "artist": "Foorin",
+      "album": "パプリカ",
+      "playCount": 0,
+      "score": 44,
+      "url": "https://music.163.com/song?id=1294889666"
     },
     {
       "title": "DAYBREAK FRONTLINE",
@@ -1173,7 +1181,7 @@
       "artist": "Chinozo",
       "album": "グッバイ宣言",
       "playCount": 0,
-      "score": 44,
+      "score": 43,
       "url": "https://music.163.com/song?id=1826139261"
     },
     {
@@ -1181,7 +1189,7 @@
       "artist": "Quadrant Shield Music / 4543187381378134 /  松风吟",
       "album": "Sunset Rose garden",
       "playCount": 0,
-      "score": 44,
+      "score": 43,
       "url": "https://music.163.com/song?id=2025682911"
     },
     {
@@ -1189,7 +1197,7 @@
       "artist": "Sirius天狼c",
       "album": "新秩序",
       "playCount": 0,
-      "score": 44,
+      "score": 43,
       "url": "https://music.163.com/song?id=1910340707"
     },
     {
@@ -1197,7 +1205,7 @@
       "artist": "肖劲辰",
       "album": "中国功夫",
       "playCount": 0,
-      "score": 44,
+      "score": 43,
       "url": "https://music.163.com/song?id=29497678"
     },
     {
@@ -1207,14 +1215,6 @@
       "playCount": 0,
       "score": 43,
       "url": "https://music.163.com/song?id=1956712935"
-    },
-    {
-      "title": "パプリカ",
-      "artist": "Foorin",
-      "album": "パプリカ",
-      "playCount": 0,
-      "score": 43,
-      "url": "https://music.163.com/song?id=1294889666"
     },
     {
       "title": "うぉ",
@@ -1237,7 +1237,7 @@
       "artist": "jeonghyeon / Noisy Choice",
       "album": "Too Far",
       "playCount": 0,
-      "score": 41,
+      "score": 40,
       "url": "https://music.163.com/song?id=2050142839"
     },
     {
@@ -1245,7 +1245,7 @@
       "artist": "Ghostwood Empire",
       "album": "As I Go",
       "playCount": 0,
-      "score": 41,
+      "score": 40,
       "url": "https://music.163.com/song?id=2032732699"
     },
     {
@@ -1261,7 +1261,7 @@
       "artist": "MIMI / 初音ミク",
       "album": "Pale",
       "playCount": 0,
-      "score": 40,
+      "score": 39,
       "url": "https://music.163.com/song?id=1824921181"
     },
     {
@@ -1269,7 +1269,7 @@
       "artist": "Anamanaguchi / 初音ミク",
       "album": "Miku",
       "playCount": 0,
-      "score": 40,
+      "score": 39,
       "url": "https://music.163.com/song?id=415786416"
     },
     {
@@ -1341,7 +1341,7 @@
       "artist": "铁铁元",
       "album": "不怕",
       "playCount": 0,
-      "score": 37,
+      "score": 36,
       "url": "https://music.163.com/song?id=2042932972"
     },
     {
@@ -1369,6 +1369,14 @@
       "url": "https://music.163.com/song?id=1499566417"
     },
     {
+      "title": "YY",
+      "artist": "ロイ-RöE-",
+      "album": "YY",
+      "playCount": 0,
+      "score": 36,
+      "url": "https://music.163.com/song?id=1862102742"
+    },
+    {
       "title": "没那种命",
       "artist": "陈小春",
       "album": "绝对收藏",
@@ -1381,7 +1389,7 @@
       "artist": "Ted Nights / Thomas Lundell / King CAAN",
       "album": "Mayday",
       "playCount": 0,
-      "score": 36,
+      "score": 35,
       "url": "https://music.163.com/song?id=1452644412"
     },
     {
@@ -1389,7 +1397,7 @@
       "artist": "RADWIMPS / 十明",
       "album": "すずめの戸締まり",
       "playCount": 0,
-      "score": 36,
+      "score": 35,
       "url": "https://music.163.com/song?id=1992342670"
     },
     {
@@ -1413,7 +1421,7 @@
       "artist": "王者荣耀 / Michał Cielecki",
       "album": "王者荣耀 游戏原声 2021 新年音乐",
       "playCount": 0,
-      "score": 35,
+      "score": 34,
       "url": "https://music.163.com/song?id=1865707183"
     },
     {
@@ -1421,7 +1429,7 @@
       "artist": "猎豹游戏-Cheetah Mobile Games / NightarcP",
       "album": "滚动的天空 Vol.4-1",
       "playCount": 0,
-      "score": 35,
+      "score": 34,
       "url": "https://music.163.com/song?id=2074724046"
     },
     {
@@ -1429,7 +1437,7 @@
       "artist": "Ted Nights / Magilo",
       "album": "Away We Go",
       "playCount": 0,
-      "score": 35,
+      "score": 34,
       "url": "https://music.163.com/song?id=1318089157"
     },
     {
@@ -1437,7 +1445,7 @@
       "artist": "RADWIMPS",
       "album": "君の名は。",
       "playCount": 0,
-      "score": 35,
+      "score": 34,
       "url": "https://music.163.com/song?id=426881487"
     },
     {
@@ -1461,7 +1469,7 @@
       "artist": "Lost Frequencies / Declan J Donovan",
       "album": "All Stand Together",
       "playCount": 0,
-      "score": 34,
+      "score": 33,
       "url": "https://music.163.com/song?id=2093215416"
     },
     {
@@ -1469,7 +1477,7 @@
       "artist": "苏逸_Suyi / 洛天依Official",
       "album": "一梦千宵",
       "playCount": 0,
-      "score": 34,
+      "score": 33,
       "url": "https://music.163.com/song?id=1913873767"
     },
     {
@@ -1477,7 +1485,7 @@
       "artist": "ヨルシカ",
       "album": "晴る",
       "playCount": 0,
-      "score": 34,
+      "score": 33,
       "url": "https://music.163.com/song?id=2114614108"
     },
     {
@@ -1485,7 +1493,7 @@
       "artist": "t+pazolite",
       "album": "Blossom CENSORED!! E.P.",
       "playCount": 0,
-      "score": 34,
+      "score": 33,
       "url": "https://music.163.com/song?id=425280774"
     },
     {
@@ -1493,7 +1501,7 @@
       "artist": "王者荣耀 / Michał Cielecki",
       "album": "王者荣耀 游戏原声 2021 新年音乐",
       "playCount": 0,
-      "score": 34,
+      "score": 33,
       "url": "https://music.163.com/song?id=1865707181"
     },
     {
@@ -1537,19 +1545,19 @@
       "url": "https://music.163.com/song?id=1870469768"
     },
     {
-      "title": "YY",
-      "artist": "ロイ-RöE-",
-      "album": "YY",
+      "title": "起风了",
+      "artist": "冯沁苑(买辣椒也用券)",
+      "album": "起风了",
       "playCount": 0,
-      "score": 32,
-      "url": "https://music.163.com/song?id=1862102742"
+      "score": 31,
+      "url": "https://music.163.com/song?id=1330348068"
     },
     {
       "title": "霜雪千年 (官方重置版)",
       "artist": "洛天依Official / 乐正绫",
       "album": "霜雪千年 (官方重置版)",
       "playCount": 0,
-      "score": 32,
+      "score": 31,
       "url": "https://music.163.com/song?id=2158558246"
     },
     {
@@ -1557,16 +1565,16 @@
       "artist": "Avicii / Martin Garrix / Simon Aldred",
       "album": "Waiting For Love",
       "playCount": 0,
-      "score": 32,
+      "score": 31,
       "url": "https://music.163.com/song?id=31356499"
     },
     {
-      "title": "起风了",
-      "artist": "冯沁苑(买辣椒也用券)",
-      "album": "起风了",
+      "title": "キセキ～未来へ～",
+      "artist": "whiteeeen",
+      "album": "キセキ～未来へ～",
       "playCount": 0,
-      "score": 31,
-      "url": "https://music.163.com/song?id=1330348068"
+      "score": 30,
+      "url": "https://music.163.com/song?id=426850114"
     },
     {
       "title": "めんどくさいのうた",
@@ -1599,14 +1607,6 @@
       "playCount": 0,
       "score": 30,
       "url": "https://music.163.com/song?id=477038344"
-    },
-    {
-      "title": "恋のMoonlight (feat. 犬山たまき)",
-      "artist": "REDALiCE / 犬山たまき",
-      "album": "恋のMoonlight",
-      "playCount": 0,
-      "score": 30,
-      "url": "https://music.163.com/song?id=1979236210"
     }
   ],
   "tracks": [
@@ -1625,7 +1625,7 @@
       "artist": "Foorin",
       "album": "パプリカ",
       "playCount": 0,
-      "score": 100,
+      "score": 63,
       "url": "https://music.163.com/song?id=1294889666",
       "cover": "https://p1.music.126.net/73Mr8_bi4jJEvvN5AhWkRA==/109951166200175284.jpg?param=120y120",
       "playable": false
@@ -1635,7 +1635,7 @@
       "artist": "陈冠希 / MC仁 / 厨房仔 / 应采儿",
       "album": "三角度",
       "playCount": 0,
-      "score": 91,
+      "score": 57,
       "url": "https://music.163.com/song?id=65739",
       "cover": "https://p1.music.126.net/hDa6w1Bw7LfUPw2VSa0HAw==/18564154325374364.jpg?param=120y120",
       "playable": false
@@ -1645,29 +1645,9 @@
       "artist": "t+pazolite / Massive New Krew / 青木志貴",
       "album": "WACCA テーマソングセレクション",
       "playCount": 0,
-      "score": 85,
+      "score": 56,
       "url": "https://music.163.com/song?id=1965624741",
       "cover": "https://p1.music.126.net/k_Rbxw6j2lU3YmmY6jFGCw==/109951167696876520.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Trouble",
-      "artist": "Avicii / Wayne Hector",
-      "album": "Stories",
-      "playCount": 0,
-      "score": 82,
-      "url": "https://music.163.com/song?id=35090546",
-      "cover": "https://p1.music.126.net/oB7Mf4_Aoao3DQ2diw2sqg==/109951170289966580.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "あのね。",
-      "artist": "あれくん / 『ユイカ』",
-      "album": "あのね。",
-      "playCount": 0,
-      "score": 82,
-      "url": "https://music.163.com/song?id=1942631186",
-      "cover": "https://p1.music.126.net/lT4lIr6Wq-LZ2tm43NpbsQ==/109951167354012562.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1675,9 +1655,19 @@
       "artist": "Ed Sheeran",
       "album": "÷ (Deluxe)",
       "playCount": 0,
-      "score": 80,
+      "score": 54,
       "url": "https://music.163.com/song?id=460043704",
       "cover": "https://p1.music.126.net/99_i681E6ZE74t_xue6PUA==/109951166151204092.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "あのね。",
+      "artist": "あれくん / 『ユイカ』",
+      "album": "あのね。",
+      "playCount": 0,
+      "score": 54,
+      "url": "https://music.163.com/song?id=1942631186",
+      "cover": "https://p1.music.126.net/lT4lIr6Wq-LZ2tm43NpbsQ==/109951167354012562.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1685,7 +1675,7 @@
       "artist": "N.Flying",
       "album": "봄이 부시게",
       "playCount": 0,
-      "score": 80,
+      "score": 54,
       "url": "https://music.163.com/song?id=1361002917",
       "cover": "https://p1.music.126.net/jyHl0k-trQUYgC36ikcIDw==/109951173909673277.jpg?param=120y120",
       "playable": false
@@ -1695,29 +1685,29 @@
       "artist": "花粥 / 王胜娚",
       "album": "粥请客（四）",
       "playCount": 0,
-      "score": 80,
+      "score": 54,
       "url": "https://music.163.com/song?id=1313354324",
       "cover": "https://p1.music.126.net/xUAfdMHdXhu3BmO4g8nOYA==/109951163573311341.jpg?param=120y120",
       "playable": true
-    },
-    {
-      "title": "キセキ～未来へ～",
-      "artist": "whiteeeen",
-      "album": "キセキ～未来へ～",
-      "playCount": 0,
-      "score": 77,
-      "url": "https://music.163.com/song?id=426850114",
-      "cover": "https://p1.music.126.net/TL5XWwmLdJzjCmlXEDNlRQ==/109951169749884214.jpg?param=120y120",
-      "playable": false
     },
     {
       "title": "泡と鎖*",
       "artist": "ロイ-RöE-",
       "album": "ウカ*",
       "playCount": 0,
-      "score": 77,
+      "score": 52,
       "url": "https://music.163.com/song?id=1318519746",
       "cover": "https://p1.music.126.net/HiydWbNoNAkaNuBRYv2yHw==/109951163608744834.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Trouble",
+      "artist": "Avicii / Wayne Hector",
+      "album": "Stories",
+      "playCount": 0,
+      "score": 50,
+      "url": "https://music.163.com/song?id=35090546",
+      "cover": "https://p1.music.126.net/oB7Mf4_Aoao3DQ2diw2sqg==/109951170289966580.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1725,19 +1715,29 @@
       "artist": "风风kaze_",
       "album": "《全职高手》第二季动画ed——Our Glory Road",
       "playCount": 0,
-      "score": 74,
+      "score": 50,
       "url": "https://music.163.com/song?id=1497087398",
       "cover": "https://p1.music.126.net/MZn3TS6u-C7q85Z_MCjk-A==/109951165485409831.jpg?param=120y120",
       "playable": true
+    },
+    {
+      "title": "キセキ～未来へ～",
+      "artist": "whiteeeen",
+      "album": "キセキ～未来へ～",
+      "playCount": 0,
+      "score": 49,
+      "url": "https://music.163.com/song?id=426850114",
+      "cover": "https://p1.music.126.net/TL5XWwmLdJzjCmlXEDNlRQ==/109951169749884214.jpg?param=120y120",
+      "playable": false
     },
     {
       "title": "小城夏天",
       "artist": "LBI利比",
       "album": "小城夏天",
       "playCount": 0,
-      "score": 71,
+      "score": 49,
       "url": "https://music.163.com/song?id=1934251776",
-      "cover": "https://p1.music.126.net/wYuFxK1i_5jqs58xXQ-Jfg==/109951167350445378.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/wYuFxK1i_5jqs58xXQ-Jfg==/109951167350445378.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1745,9 +1745,9 @@
       "artist": "接个吻，开一枪 / 沈以诚 / 薛明媛",
       "album": "失眠飞行",
       "playCount": 0,
-      "score": 71,
+      "score": 49,
       "url": "https://music.163.com/song?id=1365898499",
-      "cover": "https://p1.music.126.net/Bq6Io8lpY1l2HsQ28QKFlw==/109951164083996255.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/Bq6Io8lpY1l2HsQ28QKFlw==/109951164083996255.jpg?param=120y120",
       "playable": true
     },
     {
@@ -1755,19 +1755,9 @@
       "artist": "冯沁苑(买辣椒也用券)",
       "album": "起风了",
       "playCount": 0,
-      "score": 71,
+      "score": 49,
       "url": "https://music.163.com/song?id=1330348068",
-      "cover": "https://p1.music.126.net/diGAyEmpymX8G7JcnElncQ==/109951163699673355.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "17才",
-      "artist": "ハルカトミユキ",
-      "album": "17才",
-      "playCount": 0,
-      "score": 68,
-      "url": "https://music.163.com/song?id=1313107917",
-      "cover": "https://p1.music.126.net/dbRwC2mdbxAnMvt9lQ05mA==/109951169169681813.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/diGAyEmpymX8G7JcnElncQ==/109951163699673355.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1775,9 +1765,19 @@
       "artist": "SPYAIR",
       "album": "SPYAIR LIVE at 武道館 2012",
       "playCount": 0,
-      "score": 54,
+      "score": 45,
       "url": "https://music.163.com/song?id=401250377",
-      "cover": "https://p1.music.126.net/RGQ54aGQiTe0T4oYrZDZOw==/3273246124842760.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/RGQ54aGQiTe0T4oYrZDZOw==/3273246124842760.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "17才",
+      "artist": "ハルカトミユキ",
+      "album": "17才",
+      "playCount": 0,
+      "score": 45,
+      "url": "https://music.163.com/song?id=1313107917",
+      "cover": "https://p2.music.126.net/dbRwC2mdbxAnMvt9lQ05mA==/109951169169681813.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1785,9 +1785,9 @@
       "artist": "Tungevaag",
       "album": "Wicked Wonderland",
       "playCount": 0,
-      "score": 51,
+      "score": 44,
       "url": "https://music.163.com/song?id=28694864",
-      "cover": "https://p1.music.126.net/-ea5yMonWQ8D-MpwAeKTbQ==/109951163118669945.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/-ea5yMonWQ8D-MpwAeKTbQ==/109951163118669945.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1795,9 +1795,9 @@
       "artist": "CREAM",
       "album": "CHANGE",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=41667313",
-      "cover": "https://p1.music.126.net/szzSUa1Mt25fdSRx-9eVOA==/3287539774200207.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/szzSUa1Mt25fdSRx-9eVOA==/3287539774200207.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1805,9 +1805,9 @@
       "artist": "得田真裕",
       "album": "フジテレビ系ドラマ「いつかこの恋を思い出してきっと泣いてしまう」オリジナルサウンドトラック",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=404182725",
-      "cover": "https://p1.music.126.net/B4ESlxYWr2HDWX-A9mfrbQ==/1373290024677790.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/B4ESlxYWr2HDWX-A9mfrbQ==/1373290024677790.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1815,9 +1815,9 @@
       "artist": "铁痕电台-MSR / Sophia Pae",
       "album": "JUST THE START",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3465076960",
-      "cover": "https://p1.music.126.net/GD9X_LYSs7Na8M8L6UnERg==/109951174339517628.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/GD9X_LYSs7Na8M8L6UnERg==/109951174339517628.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1825,9 +1825,9 @@
       "artist": "指尖笑",
       "album": "戏里梦外",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3463385285",
-      "cover": "https://p1.music.126.net/HSpxrYRJzLTwFo95xMkZWw==/109951174312367148.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/HSpxrYRJzLTwFo95xMkZWw==/109951174312367148.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1835,9 +1835,9 @@
       "artist": "朔时 / 鲨潜 / 诗岸",
       "album": "慰心诗",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3456414340",
-      "cover": "https://p1.music.126.net/em9UhZ5qXRJ6rvEbu2j2-w==/109951173645300108.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/em9UhZ5qXRJ6rvEbu2j2-w==/109951173645300108.jpg?param=120y120",
       "playable": true
     },
     {
@@ -1845,9 +1845,9 @@
       "artist": "ファル公 / 篠崎あやと / 大瀬良あい",
       "album": "わらわを俗世へ連れてって！",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3450889750",
-      "cover": "https://p1.music.126.net/bEpO5vkean280KXP3-ACrQ==/109951174163221864.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/bEpO5vkean280KXP3-ACrQ==/109951174163221864.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1855,9 +1855,9 @@
       "artist": "Marino / Luminati Suns",
       "album": "Im Sorry Mom (Remix)",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3423271593",
-      "cover": "https://p1.music.126.net/Lg0lmCu7b4C10vSiHmK2Fw==/109951173779906691.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/Lg0lmCu7b4C10vSiHmK2Fw==/109951173779906691.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1865,9 +1865,9 @@
       "artist": "秋山黄色 / yama",
       "album": "Scissor Hands Up",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=3349353967",
-      "cover": "https://p1.music.126.net/cq7bIZUsHfmY_fuX2aljNg==/109951172737452311.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/cq7bIZUsHfmY_fuX2aljNg==/109951172737452311.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1875,9 +1875,9 @@
       "artist": "深海呼吸",
       "album": "银河列车",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=2721685111",
-      "cover": "https://p1.music.126.net/CCm0snMA-pkxF-uVNQMgPQ==/109951173243667672.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/CCm0snMA-pkxF-uVNQMgPQ==/109951173243667672.jpg?param=120y120",
       "playable": true
     },
     {
@@ -1885,9 +1885,9 @@
       "artist": "andymori",
       "album": "ファンファーレと熱狂",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=22714590",
-      "cover": "https://p1.music.126.net/uxz2v6Ox6PypPZVANJ93kg==/109951169888535666.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/uxz2v6Ox6PypPZVANJ93kg==/109951169888535666.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1895,9 +1895,9 @@
       "artist": "ウォルピスカーター",
       "album": "これからもウォルピス社の提供でお送りします。",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=1355846808",
-      "cover": "https://p1.music.126.net/AKMktsZziovGXop7K4H3nw==/109951163967268365.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/AKMktsZziovGXop7K4H3nw==/109951163967268365.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1905,9 +1905,9 @@
       "artist": "SawanoHiroyuki[nZk] / 瑞葵(mizuki) / Yosh / R!N/Gemie / Tielle / naNami",
       "album": "R∃/MEMBER",
       "playCount": 0,
-      "score": 45,
+      "score": 18,
       "url": "https://music.163.com/song?id=1350129438",
-      "cover": "https://p1.music.126.net/LiZyKx61RHImYt4dtl2Jcw==/109951167807565047.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/LiZyKx61RHImYt4dtl2Jcw==/109951167807565047.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1915,9 +1915,9 @@
       "artist": "格温",
       "album": "堂吉诃德的信念",
       "playCount": 0,
-      "score": 42,
+      "score": 17,
       "url": "https://music.163.com/song?id=3455206050",
-      "cover": "https://p1.music.126.net/8U3Qq6ZIWw6fJr2Dj6OBlA==/109951174190231916.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/8U3Qq6ZIWw6fJr2Dj6OBlA==/109951174190231916.jpg?param=120y120",
       "playable": false
     },
     {
@@ -1925,109 +1925,9 @@
       "artist": "緑黄色社会",
       "album": "sabotage",
       "playCount": 0,
-      "score": 42,
+      "score": 17,
       "url": "https://music.163.com/song?id=1401080930",
-      "cover": "https://p1.music.126.net/cK8535GFmcU2sQeEdxrZrw==/109951169697175654.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "雪の日とラブソング",
-      "artist": "はりーP / 初音ミク",
-      "album": "僕が最後に鳴らした音は",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=562675526",
-      "cover": "https://p1.music.126.net/Tq1Tq_plpiTfanGUd9VYiQ==/109951164170951824.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Utopia",
-      "artist": "Elliot Hsu",
-      "album": "Utopia",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=38679061",
-      "cover": "https://p1.music.126.net/IsGGJNx51XFX71CsM8ZsFA==/109951164445290612.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Wolfs",
-      "artist": "Mount Dreams",
-      "album": "Début Album",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=36492803",
-      "cover": "https://p1.music.126.net/ueXFOYrF9xHh_SW4F39sQw==/109951165778404422.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "有人喜欢（你有多久都没有看到过蓝天）",
-      "artist": "橘猫烧鲷鱼",
-      "album": "有人喜欢（你有多久都没有看到过蓝天）",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3381878429",
-      "cover": "https://p1.music.126.net/0tojwcuNCC56MPex0Dr6BA==/109951173218441287.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "世界の歩き方",
-      "artist": "月詠み",
-      "album": "世界の歩き方",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3372743662",
-      "cover": "https://p1.music.126.net/7pS3w-TUJszIGAsWnRl_Ag==/109951173097165560.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "我该怎么和你告别",
-      "artist": "半梦人乐队",
-      "album": "我该怎么和你告别",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3360382135",
-      "cover": "https://p1.music.126.net/3z-2l7Yi5Fujwnq2wYFUMw==/109951172903418761.jpg?param=120y120",
-      "playable": true
-    },
-    {
-      "title": "さようなら、花泥棒さん",
-      "artist": "メル / 初音ミク",
-      "album": "さようなら、花泥棒さん",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3354771761",
-      "cover": "https://p1.music.126.net/sjY5DXnx_TEBXcQHZ-pUQg==/109951172825558071.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "もうじき夏が終わるから",
-      "artist": "n-buna / 初音ミク",
-      "album": "花と水飴、最終電車",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=33367332",
-      "cover": "https://p2.music.126.net/HmBB9fECQ8DCCnrxYzYwWA==/109951172804116153.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "玉兰开花三月三",
-      "artist": "洛天依 / 乌龟Sui / 亚小琨",
-      "album": "玉兰开花三月三",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=3325266889",
-      "cover": "https://p2.music.126.net/VKyykN7jSgTDVyY33HOaHA==/109951172388353900.jpg?param=120y120",
-      "playable": true
-    },
-    {
-      "title": "(W)HERE",
-      "artist": "ヒトリエ",
-      "album": "イマジナリー・モノフィクション",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=28267742",
-      "cover": "https://p2.music.126.net/MNvRbYURpnMGdUmNcGGq0g==/109951165946360025.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/cK8535GFmcU2sQeEdxrZrw==/109951169697175654.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2035,29 +1935,9 @@
       "artist": "DAIKI(AWSM.)",
       "album": "TO BE HERO X Original Soundtrack \"ラッキーシアン\"",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=2745229802",
       "cover": "https://p2.music.126.net/OVhSWXsKQwG99L_ABWejFQ==/109951172000763991.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "光線歌",
-      "artist": "Guiano",
-      "album": "光線歌",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2704274431",
-      "cover": "https://p2.music.126.net/E_rAiBKjCBIToHPBcHsMqg==/109951170977763770.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Nobody Compares",
-      "artist": "One Direction",
-      "album": "Take Me Home (Special Deluxe Edition)",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=26608504",
-      "cover": "https://p2.music.126.net/S3oxolo9xyPL_APfyJ0wEQ==/6650945837331786.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2065,19 +1945,9 @@
       "artist": "アンジェラ・アキ",
       "album": "夢の終わり 愛の始まり",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=26554055",
       "cover": "https://p2.music.126.net/uf3VAvEm5IzWVUYihMEKtA==/109951171341873278.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "劣等哀歌 (feat. 初音ミク & 重音テト)",
-      "artist": "MIMI / 初音ミク / 重音テト",
-      "album": "劣等哀歌 (feat. 初音ミク & 重音テト)",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2644623438",
-      "cover": "https://p2.music.126.net/FeCtPwsogrivYchUcZldAw==/109951170131470677.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2085,29 +1955,9 @@
       "artist": "Myles Smith",
       "album": "A Minute...",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=2639502706",
       "cover": "https://p2.music.126.net/IJ3QDtcTyA6wDSiqsDQJFQ==/109951170124771784.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "負けヒロインのテーマ",
-      "artist": "うたたね歌菜",
-      "album": "負けヒロインが多すぎる！オリジナル・サウンドトラック VOL.1",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2635226403",
-      "cover": "https://p2.music.126.net/yQaTRh8AJBkgUgQI6cwlAg==/109951172291944712.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Anywhere Is",
-      "artist": "Enya",
-      "album": "Paint the Sky with Stars",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2530437",
-      "cover": "https://p2.music.126.net/KGAvFqAXckXeGGuD2fkAVw==/109951172576815764.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2115,19 +1965,9 @@
       "artist": "茉ひる",
       "album": "Handle",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=2164086049",
       "cover": "https://p2.music.126.net/8smarmbEA29DZQbTeK5tYQ==/109951169662019320.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "A Well-Earned Celebration",
-      "artist": "Evan Call",
-      "album": "TVアニメ『葬送のフリーレン』Original Soundtrack～Pre-release～",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=2116383140",
-      "cover": "https://p2.music.126.net/8RdmkeoexrTxI7PdasUkhA==/109951169761664617.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2135,49 +1975,9 @@
       "artist": "ハコニワリリィ",
       "album": "キョリ感 (Special Edition)",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=1948537486",
       "cover": "https://p2.music.126.net/DqPg17iOFXSaNwFHXra2UA==/109951167436525000.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "1/100のアイ",
-      "artist": "すりぃ / 初音ミク",
-      "album": "パラドックス",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1914695652",
-      "cover": "https://p2.music.126.net/d2bHzLLH4VE1yDaXja4v5A==/109951166974631413.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Catch the Wave",
-      "artist": "livetune / 初音ミク",
-      "album": "初音ミク Project DIVA MEGA39’s 10th アニバーサリーコレクション",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1824721966",
-      "cover": "https://p2.music.126.net/tgxgEriYZw5mopc3xUjuaw==/109951165777115374.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "ネオネオン",
-      "artist": "DECO*27 / 初音ミク",
-      "album": "アンデッドアリス",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1497529942",
-      "cover": "https://p2.music.126.net/K_zli8pM7cREvUOwn_4f4A==/109951170600293577.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Traveling Light",
-      "artist": "Joel Hanson / Sara Groves",
-      "album": "Traveling Light",
-      "playCount": 0,
-      "score": 40,
-      "url": "https://music.163.com/song?id=1491585",
-      "cover": "https://p2.music.126.net/iYWdWKJuRPlZUNGsV8IW7w==/109951173249717330.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2185,7 +1985,7 @@
       "artist": "KORAYUME",
       "album": "Heartbeat",
       "playCount": 0,
-      "score": 40,
+      "score": 16,
       "url": "https://music.163.com/song?id=1337702711",
       "cover": "https://p2.music.126.net/5deU0PnKCTv0NHicfdHEVg==/109951163845798197.jpg?param=120y120",
       "playable": false
@@ -2195,19 +1995,9 @@
       "artist": "鹿乃",
       "album": "one",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=537854740",
-      "cover": "https://p1.music.126.net/iLcmytETSkZgd8xcGVEO5A==/109951163200361748.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "A Thousand Miles",
-      "artist": "Vanessa Carlton",
-      "album": "Best of Vanessa Carlton",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3795680",
-      "cover": "https://p1.music.126.net/_0O0Aw-yBMAS1fUaLqD2aw==/109951166228967540.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/iLcmytETSkZgd8xcGVEO5A==/109951163200361748.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2215,49 +2005,19 @@
       "artist": "veks",
       "album": "The Hopes",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=3442780658",
-      "cover": "https://p1.music.126.net/oO1zQdFZVrHuOLv7oD5PaQ==/109951174029502099.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/oO1zQdFZVrHuOLv7oD5PaQ==/109951174029502099.jpg?param=120y120",
       "playable": true
-    },
-    {
-      "title": "花骨朵",
-      "artist": "洛天依Official / 亞細亞曠世奇才",
-      "album": "一一",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3438968283",
-      "cover": "https://p1.music.126.net/VIrCAMliVwGP-ylAvyVvPg==/109951174264430497.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Fight Song / Amazing Grace",
-      "artist": "The Piano Guys",
-      "album": "Fight Song / Amazing Grace",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=34200785",
-      "cover": "https://p1.music.126.net/bARF8CvVVjtRmq0MNUk7iw==/109951163464823711.jpg?param=120y120",
-      "playable": false
     },
     {
       "title": "NightFall (夜幕)",
       "artist": "JietheWrld",
       "album": "NightFall (夜幕)",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=3415916060",
-      "cover": "https://p1.music.126.net/6TKc2qPEswLM0r66vQbheg==/109951173687957489.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "寂月",
-      "artist": "阿鲲",
-      "album": "苍兰诀 影视原声带",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3357948959",
-      "cover": "https://p1.music.126.net/bW5MT6xRY8qcXH8sEUwQJg==/109951167805472579.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/6TKc2qPEswLM0r66vQbheg==/109951173687957489.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2265,19 +2025,9 @@
       "artist": "陈老师LILC / 陈俞霏",
       "album": "关于我",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=3345494163",
-      "cover": "https://p1.music.126.net/8CWmunU2ImXr_EdefkhHoA==/109951172666485919.jpg?param=120y120",
-      "playable": true
-    },
-    {
-      "title": "句With You",
-      "artist": "摄音记 / 张天奕ZTYick / 杨世贸",
-      "album": "有一天、我跳下了船",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=3338418186",
-      "cover": "https://p1.music.126.net/XVZPT7Nxr_uIzm3D-6glfg==/109951172576032644.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/8CWmunU2ImXr_EdefkhHoA==/109951172666485919.jpg?param=120y120",
       "playable": true
     },
     {
@@ -2285,9 +2035,9 @@
       "artist": "Vitamin String Quartet",
       "album": "VSQ Performs the Hits of 2014",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=31384974",
-      "cover": "https://p1.music.126.net/-OZXKtCeA82mjqNWfS4JbA==/2908208255837222.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/-OZXKtCeA82mjqNWfS4JbA==/2908208255837222.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2295,19 +2045,9 @@
       "artist": "安田レイ",
       "album": "Will",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=29460678",
-      "cover": "https://p1.music.126.net/1T0xbrsvV5i_Dm-4Mf47og==/109951169205493933.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "アイロニ",
-      "artist": "すこっぷ / 初音ミク",
-      "album": "VOCAROCK collection 4 feat. 初音ミク",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=28411815",
-      "cover": "https://p1.music.126.net/OGC_-6NGZUag4pETRlkvSQ==/6041816394875075.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/1T0xbrsvV5i_Dm-4Mf47og==/109951169205493933.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2315,9 +2055,9 @@
       "artist": "ゆかな",
       "album": "TVアニメ「アマガミSS」ENDING THEME COLLECTION",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=28302837",
-      "cover": "https://p1.music.126.net/jBjpUeX_vpP4hrqQUNppgQ==/109951163598755614.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/jBjpUeX_vpP4hrqQUNppgQ==/109951163598755614.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2325,9 +2065,9 @@
       "artist": "三浦大知",
       "album": "Horizon Dreamer",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2630258193",
-      "cover": "https://p1.music.126.net/s-0meY9Kpvu_aRwYEfguBg==/109951169987220789.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/s-0meY9Kpvu_aRwYEfguBg==/109951169987220789.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2335,9 +2075,9 @@
       "artist": "eill",
       "album": "my dream box",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2628286709",
-      "cover": "https://p1.music.126.net/3wMLE1V8h4r6o6zcikJTqQ==/109951170027145193.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/3wMLE1V8h4r6o6zcikJTqQ==/109951170027145193.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2345,9 +2085,9 @@
       "artist": "涼海ネモ",
       "album": "楔",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2119807606",
-      "cover": "https://p1.music.126.net/wHQm9AXzzLGwt4nisnNzLw==/109951169278320170.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/wHQm9AXzzLGwt4nisnNzLw==/109951169278320170.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2355,9 +2095,9 @@
       "artist": "八木海莉",
       "album": "know me...",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=2095882368",
-      "cover": "https://p1.music.126.net/vG177BlInLPR5DwmuM5uuA==/109951169024604336.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/vG177BlInLPR5DwmuM5uuA==/109951169024604336.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2365,9 +2105,9 @@
       "artist": "カンザキイオリ",
       "album": "不器用な男",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=1911301853",
-      "cover": "https://p1.music.126.net/3rQFyesVP4qg9eCFIYWAtw==/109951168567593398.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/3rQFyesVP4qg9eCFIYWAtw==/109951168567593398.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2375,9 +2115,9 @@
       "artist": "ヰ世界情緒",
       "album": "創生",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=1907751320",
-      "cover": "https://p1.music.126.net/c1JArnXMoUkEQdS1EcLXyw==/109951168567591834.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/c1JArnXMoUkEQdS1EcLXyw==/109951168567591834.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2385,69 +2125,19 @@
       "artist": "Avicii",
       "album": "AVĪCI（02） (Reboot)",
       "playCount": 0,
-      "score": 37,
+      "score": 15,
       "url": "https://music.163.com/song?id=1850920622",
-      "cover": "https://p1.music.126.net/CEcJU7xBqAHcNibVejPnQg==/109951166282746369.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/CEcJU7xBqAHcNibVejPnQg==/109951166282746369.jpg?param=120y120",
       "playable": true
-    },
-    {
-      "title": "HACK",
-      "artist": "末吉秀太",
-      "album": "夏恋バスケット♪",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=1460572578",
-      "cover": "https://p1.music.126.net/aMSW1WMQsV_gKnB9k1rvBQ==/109951165114780620.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "思想犯",
-      "artist": "ヨルシカ",
-      "album": "思想犯",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=1457709580",
-      "cover": "https://p1.music.126.net/OWvCQnwUzt-LOcWSCYqW9Q==/109951165084906395.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "impulse",
-      "artist": "AliA",
-      "album": "AliVe",
-      "playCount": 0,
-      "score": 37,
-      "url": "https://music.163.com/song?id=1349892107",
-      "cover": "https://p1.music.126.net/pf9irFwAOevgwcw8bzSGTQ==/109951167874347450.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Euphoria",
-      "artist": "じん / IA",
-      "album": "IA/04 -STAR-",
-      "playCount": 0,
-      "score": 34,
-      "url": "https://music.163.com/song?id=551339691",
-      "cover": "https://p1.music.126.net/lbvRS9GqvUN4Z3wL5H-OCQ==/109951171933334436.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "Don't Walk Away",
-      "artist": "Johannes Hager / Jacob Alm",
-      "album": "Don't Walk Away",
-      "playCount": 0,
-      "score": 34,
-      "url": "https://music.163.com/song?id=511921174",
-      "cover": "https://p1.music.126.net/xPLo3xmGDoblRfmnUa3Hzw==/109951163039891565.jpg?param=120y120",
-      "playable": false
     },
     {
       "title": "Closer",
       "artist": "The Chainsmokers / Halsey",
       "album": "Closer",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=423228325",
-      "cover": "https://p1.music.126.net/NAT_u_xqHJDeZeiyDls1lQ==/109951167389372164.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/NAT_u_xqHJDeZeiyDls1lQ==/109951167389372164.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2455,9 +2145,9 @@
       "artist": "张卡斯 / 洛天依Official",
       "album": "一一",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=3459793489",
-      "cover": "https://p1.music.126.net/VIrCAMliVwGP-ylAvyVvPg==/109951174264430497.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/VIrCAMliVwGP-ylAvyVvPg==/109951174264430497.jpg?param=120y120",
       "playable": true
     },
     {
@@ -2465,19 +2155,9 @@
       "artist": "龚琳娜",
       "album": "有一种远方叫阿里",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=3330150662",
-      "cover": "https://p1.music.126.net/nE0Ke9wK2_zdcVt_ggJfKw==/109951172454789593.jpg?param=120y120",
-      "playable": false
-    },
-    {
-      "title": "メタモリボン",
-      "artist": "emon (Tes.) / 鏡音リン",
-      "album": "メタモリボン",
-      "playCount": 0,
-      "score": 34,
-      "url": "https://music.163.com/song?id=2010289108",
-      "cover": "https://p1.music.126.net/OZFSrzZ_9yYEJ9dc0bnWgQ==/109951168189425209.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/nE0Ke9wK2_zdcVt_ggJfKw==/109951172454789593.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2485,9 +2165,9 @@
       "artist": "emon (Tes.) / 初音ミク",
       "album": "Lucky☆Orb",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=1363687284",
-      "cover": "https://p1.music.126.net/pNLKKxMsBXedJsX835ORFw==/109951165762245374.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/pNLKKxMsBXedJsX835ORFw==/109951165762245374.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2495,9 +2175,9 @@
       "artist": "CREAM",
       "album": "Sounds Good",
       "playCount": 0,
-      "score": 34,
+      "score": 14,
       "url": "https://music.163.com/song?id=1309915266",
-      "cover": "https://p1.music.126.net/9YDuztrA7z_R_DMe3JluZw==/109951163555290306.jpg?param=120y120",
+      "cover": "https://p2.music.126.net/9YDuztrA7z_R_DMe3JluZw==/109951163555290306.jpg?param=120y120",
       "playable": false
     },
     {
@@ -2505,7 +2185,7 @@
       "artist": "back number",
       "album": "わたがし",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=698951",
       "cover": "https://p1.music.126.net/YyTnYTDckHbLYe6EwfDWbg==/109951165443460175.jpg?param=120y120",
       "playable": false
@@ -2515,7 +2195,7 @@
       "artist": "nobodyknows+",
       "album": "Gundam 30th Anniversary Box Gundam Songs 145",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=4939896",
       "cover": "https://p1.music.126.net/nVk0rGsANtE26z8vEyqKsA==/109951168910221630.jpg?param=120y120",
       "playable": false
@@ -2525,7 +2205,7 @@
       "artist": "Lady Gaga",
       "album": "The Cure",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=472045959",
       "cover": "https://p1.music.126.net/bARV4ZiYwNpoaZTyhtEwLg==/18679603046750668.jpg?param=120y120",
       "playable": false
@@ -2535,7 +2215,7 @@
       "artist": "High Dive Heart",
       "album": "Misfit",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=452620634",
       "cover": "https://p1.music.126.net/SdTNyKl9Mm5oWVqzVdis4Q==/109951164855640192.jpg?param=120y120",
       "playable": false
@@ -2545,7 +2225,7 @@
       "artist": "碧蓝航线",
       "album": "碧蓝航线 大型活动OST Vol.7「开幕！天使们的碧蓝舞台」OST",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3465888290",
       "cover": "https://p1.music.126.net/CG4_mOAOZ4kCurfLDbt3-g==/109951174346949696.jpg?param=120y120",
       "playable": true
@@ -2555,7 +2235,7 @@
       "artist": "Evil Neuro / かめりあ",
       "album": "do_not_reboot",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3460352852",
       "cover": "https://p1.music.126.net/okhIVDPSYMgIz7xC045qEg==/109951174268356125.jpg?param=120y120",
       "playable": false
@@ -2565,7 +2245,7 @@
       "artist": "供销社乐队 / 边缘",
       "album": "遗憾总是贯穿人生始终",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3452837932",
       "cover": "https://p1.music.126.net/ERu6tiyFQ-rpGSsFMkrCIQ==/109951174155476123.jpg?param=120y120",
       "playable": true
@@ -2575,7 +2255,7 @@
       "artist": "稲葉陽炎 / 重音テト / GUMI",
       "album": "HYPER☆FUMETSU",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3452311199",
       "cover": "https://p1.music.126.net/_PBhbdoDo5ZcWApYDi_jpw==/109951174148844539.jpg?param=120y120",
       "playable": false
@@ -2585,7 +2265,7 @@
       "artist": "さちこ",
       "album": "消えゆく花火の下で君を愛す",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3408854657",
       "cover": "https://p1.music.126.net/Fs4oD4vUu4yNuGqrpmy86w==/109951173597222364.jpg?param=120y120",
       "playable": true
@@ -2595,7 +2275,7 @@
       "artist": "向小羊",
       "album": "冬与春与我",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=3336500196",
       "cover": "https://p1.music.126.net/27bXsqSAcv63Dp42H94GpQ==/109951172495124725.jpg?param=120y120",
       "playable": false
@@ -2605,9 +2285,329 @@
       "artist": "ナツノセ",
       "album": "蝉時雨",
       "playCount": 0,
-      "score": 31,
+      "score": 12,
       "url": "https://music.163.com/song?id=2752349497",
       "cover": "https://p1.music.126.net/e5obHBXTZFDsPjp7IHCwjg==/109951172102323358.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "斑彩",
+      "artist": "kobasolo / 由 -iu-",
+      "album": "斑彩",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2725982315",
+      "cover": "https://p1.music.126.net/srGqNXf4jST4mhhqawYWoQ==/109951171462915582.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Blued Memory",
+      "artist": "Dankidz / なこたんまる",
+      "album": "Blued Memory",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2658113537",
+      "cover": "https://p1.music.126.net/yCta6HhFBexAln3Y5NzLWQ==/109951170281323966.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Wave",
+      "artist": "清水美依紗",
+      "album": "Wave",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2604133850",
+      "cover": "https://p1.music.126.net/HNcjmeGy08Gr_SZK1LmSFg==/109951169742372770.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "8の季節",
+      "artist": "Haruka Nakamura",
+      "album": "劇場アニメ ルックバック オリジナルサウンドトラック",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2600522738",
+      "cover": "https://p1.music.126.net/TZyy6V0geCU5zP0j9lLDZg==/109951169703704961.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Sugarless GiRL",
+      "artist": "CAPSULE",
+      "album": "Sugarless GiRL",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=22657352",
+      "cover": "https://p1.music.126.net/nW77WGo2D1IvUsbjq0wWiQ==/109951168471246685.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Dangerous",
+      "artist": "Olivia Addams",
+      "album": "Dangerous",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=2085760327",
+      "cover": "https://p1.music.126.net/4jGT1zoEiFMOrdBTsWm4tw==/109951168993973279.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Never See Me Again",
+      "artist": "Goostavo",
+      "album": "Never See Me Again",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1996755298",
+      "cover": "https://p1.music.126.net/zsiK_k8JbUCQSI3r5keX2A==/109951171936434402.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "風色Letter",
+      "artist": "水瀬いのり",
+      "album": "glow",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1958689637",
+      "cover": "https://p1.music.126.net/Kq-WU3L7_FGomSrRNTRN1A==/109951167584760428.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "夏に溺れたい",
+      "artist": "Nao'ymt / 伊沢麻未",
+      "album": "夏に溺れたい",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1945498699",
+      "cover": "https://p1.music.126.net/dZ1vcoaCZVUuI1c11oul9A==/109951167389138244.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "僕にできること",
+      "artist": "Nissy(西島隆弘)",
+      "album": "僕にできること",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1456661718",
+      "cover": "https://p1.music.126.net/REIRlhdZa8xuHel4SoFf8g==/109951165073565458.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "提拉米苏",
+      "artist": "新乐尘符 / 李思雨",
+      "album": "提拉米苏",
+      "playCount": 0,
+      "score": 12,
+      "url": "https://music.163.com/song?id=1393616255",
+      "cover": "https://p1.music.126.net/VKYh1vcQl8vRUUSw8EL_AQ==/109951164389552341.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Something Just Like This / Hungarian Rhapsody",
+      "artist": "The Piano Guys / Guy Berryman / Chris Martin / Andrew Taggart",
+      "album": "Something Just Like This / Hungarian Rhapsody",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=533296050",
+      "cover": "https://p1.music.126.net/VDHnrMrxT7sBeElHJqf0EQ==/109951165983991918.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "東京キャスター",
+      "artist": "はりーP / 初音ミク",
+      "album": "RESCUE OF RAINBOWS",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=4884207",
+      "cover": "https://p1.music.126.net/cfwYHa8g2wSsUnyTkoQCTg==/109951164170959058.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "ウミユリ海底譚",
+      "artist": "nameless / n-buna",
+      "album": "ニコラボ",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=448706077",
+      "cover": "https://p1.music.126.net/8gy1hd3itNPStTbUdFEWTQ==/18620229418045166.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Alice in 冷凍庫",
+      "artist": "Orangestar / IA",
+      "album": "Alice in 冷凍庫",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=447279046",
+      "cover": "https://p1.music.126.net/NobrXWT0jAdj_ss902vUpg==/18720284976164935.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Elements",
+      "artist": "John Michael Howell / ZVC",
+      "album": "Elements",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3437428784",
+      "cover": "https://p1.music.126.net/JpyFFUYqrVXfWMwTBMSuPA==/109951173976310221.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "時化",
+      "artist": "Guiano",
+      "album": "時化",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3417909466",
+      "cover": "https://p1.music.126.net/5p43TWTs4-AA70er6FJx_g==/109951173711798567.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "纸翼留白 洛天依 ver.|prod.lucien",
+      "artist": "洛天依 / 路灯 / J_2C",
+      "album": "毕业季·纸翼留白",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3417133296",
+      "cover": "https://p1.music.126.net/m9ycNJQlOCWBjQnOGRyVlw==/109951173703221847.jpg?param=120y120",
+      "playable": true
+    },
+    {
+      "title": "High Hopes",
+      "artist": "Chris James",
+      "album": "LET THE LIGHT IN!",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3403921825",
+      "cover": "https://p1.music.126.net/nX1L9yKWIShyVMMA3cY4jQ==/109951173529794300.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "昔へ送る言葉",
+      "artist": "楓 / 宮舞モカ",
+      "album": "昔へ送る言葉",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3388517323",
+      "cover": "https://p1.music.126.net/1klRnIC3YN0q77XLfsDjAA==/109951173311970246.jpg?param=120y120",
+      "playable": true
+    },
+    {
+      "title": "夏日幻想（feat.ayuriあゆり）",
+      "artist": "ayuriあゆり",
+      "album": "夏日幻想",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3328421743",
+      "cover": "https://p2.music.126.net/Fp5N1mLHYvvYB9zDr5ipMw==/109951168765560710.jpg?param=120y120",
+      "playable": true
+    },
+    {
+      "title": "25コ目の染色体",
+      "artist": "上白石萌音",
+      "album": "Dear Jubilee -RADWIMPS TRIBUTE-",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=3319487288",
+      "cover": "https://p2.music.126.net/Q_1EdS3P6ezpmRCz1GUJWQ==/109951172310600172.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Wake (Studio)",
+      "artist": "Hillsong Young & Free",
+      "album": "We Are Young & Free",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=33051312",
+      "cover": "https://p2.music.126.net/ROu52DfZhbUtYQTt_X8vpg==/109951167557295220.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "Spirits",
+      "artist": "KOKIA",
+      "album": "アルカディアの蒼き巫女 オリジナル・サウンドトラック",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=32069326",
+      "cover": "https://p2.music.126.net/VZGNAGtF1rWYCl_BRODjVA==/2945591652245516.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "空想フォレスト",
+      "artist": "伊東歌詞太郎",
+      "album": "一意専心",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=28524471",
+      "cover": "https://p2.music.126.net/rsFCW-5q4x5MpB_tJGNzKQ==/109951173022191692.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "華色の青春",
+      "artist": "うたたね歌菜",
+      "album": "負けヒロインが多すぎる！オリジナル・サウンドトラック VOL.1",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2635226404",
+      "cover": "https://p2.music.126.net/yQaTRh8AJBkgUgQI6cwlAg==/109951172291944712.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "消えない温度",
+      "artist": "Kotoha",
+      "album": "Autumn Vox",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2617286665",
+      "cover": "https://p2.music.126.net/Teiau6Ua-5bEjgsX2SyWIQ==/109951169871816277.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "春風 (feat. nakotanmaru)",
+      "artist": "Ton Magie / RoaNn / なこたんまる",
+      "album": "春風 (feat. nakotanmaru)",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2599850139",
+      "cover": "https://p2.music.126.net/WIkEf71vPB4Nr_opVAzspQ==/109951169697833773.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "泡沫、哀のまほろば (幻想万華鏡 永夜異変の章 OP主題歌)",
+      "artist": "幽閉サテライト",
+      "album": "泡沫、哀のまほろば (幻想万華鏡 永夜異変の章OP主題歌「泡沫、哀のまほろば」収録)",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=22780387",
+      "cover": "https://p2.music.126.net/Yc40n-DwoQpgWhE0TnvGJA==/109951173518171641.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "マイペース",
+      "artist": "SunSet Swish",
+      "album": "SunSet Swish 5th Anniversary Complete Best",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=22766135",
+      "cover": "https://p2.music.126.net/yu45bMlj0e_GK84BKNOCZw==/109951166201662641.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "ブレーメン - Bremen",
+      "artist": "BAK / 優里",
+      "album": "ブレーメン - Bremen",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2136860957",
+      "cover": "https://p2.music.126.net/EnwOszfNksEHWm9Ub0DTMw==/109951169422462777.jpg?param=120y120",
+      "playable": false
+    },
+    {
+      "title": "満ちてゆく",
+      "artist": "藤井風",
+      "album": "満ちてゆく",
+      "playCount": 0,
+      "score": 11,
+      "url": "https://music.163.com/song?id=2135625944",
+      "cover": "https://p2.music.126.net/EJbqC_DxFt34hHI_b1wa8A==/109951169411341819.jpg?param=120y120",
       "playable": false
     }
   ]
