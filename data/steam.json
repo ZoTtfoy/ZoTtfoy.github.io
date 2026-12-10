@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:46:06.155Z",
+  "updated": "2026-12-10T16:47:37.902Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 285,
@@ -227,7 +227,7 @@
   "lib": {
     "source": "api",
     "totalGames": 145,
-    "totalHours": 3898,
+    "totalHours": 3907,
     "perfect": 5,
     "partial": false
   },
@@ -235,8 +235,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2579.7,
-      "hours2w": 61.5,
+      "hours": 2589.3,
+      "hours2w": 64.9,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -288,7 +288,7 @@
       "appid": 431960,
       "name": "Wallpaper Engine",
       "hours": 113.1,
-      "hours2w": 8.8,
+      "hours2w": 1.4,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
       "coverFallback": "",
