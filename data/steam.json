@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T08:22:49.066Z",
+  "updated": "2026-12-18T08:08:23.157Z",
   "steamId": "76561199120970154",
   "source": "inventory",
-  "inventoryTotal": 285,
+  "inventoryTotal": 286,
   "apps": [
     220,
     550,
@@ -16,6 +16,7 @@
     324800,
     391220,
     406150,
+    412020,
     413150,
     431960,
     493340,
@@ -66,6 +67,7 @@
     324800,
     391220,
     406150,
+    412020,
     413150,
     431960,
     493340,
@@ -94,7 +96,7 @@
     3186040,
     3339420
   ],
-  "portraitChecked": 47,
+  "portraitChecked": 48,
   "games": [
     {
       "appid": 220,
@@ -145,6 +147,10 @@
       "name": "Refunct"
     },
     {
+      "appid": 412020,
+      "name": "地铁：离乡"
+    },
+    {
       "appid": 413150,
       "name": "Stardew Valley"
     },
@@ -187,10 +193,6 @@
     {
       "appid": 1038740,
       "name": "Fluffy Store"
-    },
-    {
-      "appid": 1082430,
-      "name": "历历在目"
     }
   ],
   "events": [
@@ -227,7 +229,7 @@
   "lib": {
     "source": "api",
     "totalGames": 145,
-    "totalHours": 3924,
+    "totalHours": 3927,
     "perfect": 5,
     "partial": false
   },
@@ -235,8 +237,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2599,
-      "hours2w": 47.6,
+      "hours": 2600.8,
+      "hours2w": 43.1,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -430,7 +432,7 @@
       "hours": 17.7,
       "hours2w": 0.1,
       "last": "",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1797504747",
       "coverFallback": "",
       "ach": {
         "have": 28,
