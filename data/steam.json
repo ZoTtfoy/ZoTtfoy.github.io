@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T07:50:17.622Z",
+  "updated": "2026-12-20T08:00:28.249Z",
   "steamId": "76561199120970154",
   "source": "inventory",
-  "inventoryTotal": 286,
+  "inventoryTotal": 288,
   "apps": [
     220,
     550,
@@ -51,7 +51,8 @@
     3339420,
     3472480,
     3527290,
-    3923090
+    3923090,
+    4561430
   ],
   "portraitBase": "https://cdn.cloudflare.steamstatic.com/steam/apps/{id}/library_600x900.jpg",
   "portraitApps": [
@@ -96,7 +97,7 @@
     3186040,
     3339420
   ],
-  "portraitChecked": 48,
+  "portraitChecked": 49,
   "games": [
     {
       "appid": 220,
@@ -229,7 +230,7 @@
   "lib": {
     "source": "api",
     "totalGames": 145,
-    "totalHours": 3929,
+    "totalHours": 3931,
     "perfect": 5,
     "partial": false
   },
@@ -237,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2602.3,
-      "hours2w": 42.9,
+      "hours": 2604.8,
+      "hours2w": 38.8,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -326,7 +327,7 @@
       "appid": 275850,
       "name": "No Man's Sky",
       "hours": 37.5,
-      "hours2w": 0.8,
+      "hours2w": 0,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/275850/header.jpg",
       "coverFallback": "",
@@ -430,7 +431,7 @@
       "appid": 4001890,
       "name": "How to Fish",
       "hours": 17.7,
-      "hours2w": 0.1,
+      "hours2w": 0,
       "last": "",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1797504747",
       "coverFallback": "",
