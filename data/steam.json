@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:49:05.482Z",
+  "updated": "2026-12-22T08:48:45.786Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 288,
@@ -230,7 +230,7 @@
   "lib": {
     "source": "api",
     "totalGames": 145,
-    "totalHours": 3935,
+    "totalHours": 3940,
     "perfect": 5,
     "partial": false
   },
@@ -238,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2606.8,
-      "hours2w": 38.7,
+      "hours": 2612,
+      "hours2w": 39.3,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -392,7 +392,7 @@
       "appid": 1817230,
       "name": "Hi-Fi RUSH",
       "hours": 18.3,
-      "hours2w": 1.2,
+      "hours2w": 0.2,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1817230/header.jpg",
       "coverFallback": "",
