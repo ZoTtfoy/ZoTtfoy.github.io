@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:46:25.335Z",
+  "updated": "2026-12-25T08:57:38.842Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 288,
@@ -230,7 +230,7 @@
   "lib": {
     "source": "api",
     "totalGames": 145,
-    "totalHours": 3946,
+    "totalHours": 3948,
     "perfect": 5,
     "partial": false
   },
@@ -238,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2614.5,
-      "hours2w": 27.2,
+      "hours": 2616.5,
+      "hours2w": 25.9,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
