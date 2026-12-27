@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:36:09.576Z",
+  "updated": "2026-12-27T08:45:13.041Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 288,
@@ -229,8 +229,8 @@
   ],
   "lib": {
     "source": "api",
-    "totalGames": 145,
-    "totalHours": 3948,
+    "totalGames": 146,
+    "totalHours": 3971,
     "perfect": 5,
     "partial": false
   },
@@ -238,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2616.5,
-      "hours2w": 25.4,
+      "hours": 2618.6,
+      "hours2w": 25.1,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -291,7 +291,7 @@
       "appid": 431960,
       "name": "Wallpaper Engine",
       "hours": 113.8,
-      "hours2w": 0.6,
+      "hours2w": 0,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/431960/header.jpg",
       "coverFallback": "",
@@ -373,6 +373,19 @@
       "ach": {
         "have": 6,
         "total": 49
+      }
+    },
+    {
+      "appid": 1920960,
+      "name": "VPet-Simulator",
+      "hours": 21,
+      "hours2w": 0,
+      "last": "",
+      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1920960/header.jpg",
+      "coverFallback": "",
+      "ach": {
+        "have": 8,
+        "total": 99
       }
     },
     {
@@ -601,19 +614,6 @@
       "ach": {
         "have": 29,
         "total": 54
-      }
-    },
-    {
-      "appid": 753640,
-      "name": "Outer Wilds",
-      "hours": 8.9,
-      "hours2w": 0,
-      "last": "",
-      "cover": "https://cdn.akamai.steamstatic.com/steam/apps/753640/header.jpg",
-      "coverFallback": "",
-      "ach": {
-        "have": 2,
-        "total": 31
       }
     }
   ],
@@ -1079,6 +1079,10 @@
       "name": "Toram Online"
     },
     {
+      "appid": 1920960,
+      "name": "VPet-Simulator"
+    },
+    {
       "appid": 1927720,
       "name": "Monument Valley"
     },
@@ -1200,6 +1204,11 @@
     }
   ],
   "added": [
+    {
+      "appid": 1920960,
+      "name": "VPet-Simulator",
+      "at": "2026-12-27"
+    },
     {
       "appid": 3430470,
       "name": "PLATiNA :: LAB",
