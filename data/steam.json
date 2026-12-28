@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T08:45:13.041Z",
+  "updated": "2026-12-28T09:43:43.854Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 288,
@@ -230,7 +230,7 @@
   "lib": {
     "source": "api",
     "totalGames": 146,
-    "totalHours": 3971,
+    "totalHours": 3973,
     "perfect": 5,
     "partial": false
   },
@@ -238,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2618.6,
-      "hours2w": 25.1,
+      "hours": 2620.7,
+      "hours2w": 27.1,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -252,7 +252,7 @@
       "appid": 553850,
       "name": "HELLDIVERS™ 2",
       "hours": 211.9,
-      "hours2w": 0.6,
+      "hours2w": 0.1,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/553850/header.jpg",
       "coverFallback": "",
