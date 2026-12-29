@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:43:43.854Z",
+  "updated": "2026-12-29T09:27:55.598Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 288,
@@ -230,7 +230,7 @@
   "lib": {
     "source": "api",
     "totalGames": 146,
-    "totalHours": 3973,
+    "totalHours": 3974,
     "perfect": 5,
     "partial": false
   },
@@ -238,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2620.7,
-      "hours2w": 27.1,
+      "hours": 2621.1,
+      "hours2w": 25.9,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -252,7 +252,7 @@
       "appid": 553850,
       "name": "HELLDIVERS™ 2",
       "hours": 211.9,
-      "hours2w": 0.1,
+      "hours2w": 0,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/553850/header.jpg",
       "coverFallback": "",
@@ -265,7 +265,7 @@
       "appid": 960170,
       "name": "DJMAX RESPECT V",
       "hours": 137.3,
-      "hours2w": 3,
+      "hours2w": 0.4,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/960170/header.jpg",
       "coverFallback": "",
