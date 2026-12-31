@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:16:34.312Z",
+  "updated": "2026-12-31T09:20:21.906Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 288,
@@ -229,8 +229,8 @@
   ],
   "lib": {
     "source": "api",
-    "totalGames": 146,
-    "totalHours": 3977,
+    "totalGames": 147,
+    "totalHours": 3988,
     "perfect": 5,
     "partial": false
   },
@@ -238,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2624.7,
-      "hours2w": 28.9,
+      "hours": 2632.7,
+      "hours2w": 33.8,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -1201,9 +1201,18 @@
     {
       "appid": 4656000,
       "name": "BOMBANANA!"
+    },
+    {
+      "appid": 5734740,
+      "name": "ALL PASSENGERS BUCKLE UP Demo"
     }
   ],
   "added": [
+    {
+      "appid": 5734740,
+      "name": "ALL PASSENGERS BUCKLE UP Demo",
+      "at": "2026-12-31"
+    },
     {
       "appid": 1920960,
       "name": "VPet-Simulator",
