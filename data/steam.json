@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:20:21.906Z",
+  "updated": "2027-01-01T09:41:28.984Z",
   "steamId": "76561199120970154",
   "source": "inventory",
   "inventoryTotal": 288,
@@ -230,7 +230,7 @@
   "lib": {
     "source": "api",
     "totalGames": 147,
-    "totalHours": 3988,
+    "totalHours": 3989,
     "perfect": 5,
     "partial": false
   },
@@ -238,8 +238,8 @@
     {
       "appid": 1172470,
       "name": "Apex Legends",
-      "hours": 2632.7,
-      "hours2w": 33.8,
+      "hours": 2633.2,
+      "hours2w": 32.4,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg",
       "coverFallback": "",
@@ -264,8 +264,8 @@
     {
       "appid": 960170,
       "name": "DJMAX RESPECT V",
-      "hours": 137.3,
-      "hours2w": 0.4,
+      "hours": 138,
+      "hours2w": 1.1,
       "last": "",
       "cover": "https://cdn.akamai.steamstatic.com/steam/apps/960170/header.jpg",
       "coverFallback": "",
